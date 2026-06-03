@@ -93,9 +93,9 @@
   right: 0;
   width: 250px;
   height: calc(100vh - 100px);
-  background: var(--color-background);
-  border-left: 2px solid var(--color-border);
-  border-bottom: 2px solid var(--color-border);
+  background: var(--color-text-light);
+  border-left: 2px solid var(--color-text-dark);
+  border-bottom: 2px solid var(--color-text-dark);
   z-index: 99;
   padding: 40px;
   display: flex;
