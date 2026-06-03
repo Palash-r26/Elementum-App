@@ -1,0 +1,115 @@
+.testimonialsSection {
+  padding: 60px 0;
+  position: relative;
+  overflow: hidden;
+}
+
+@media (min-width: 992px) {
+  .testimonialsSection {
+    padding: 120px 0;
+  }
+}
+
+.testimonialsContainer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.heading {
+  font-size: 40px;
+  line-height: 1.1;
+  text-align: center;
+  margin-bottom: 80px;
+  position: relative;
+}
+
+@media (min-width: 992px) {
+  .heading {
+    font-size: 56px;
+  }
+}
+
+.quoteWrapper {
+  position: relative;
+  width: 100%;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.quoteBox {
+  background-color: var(--color-green-light);
+  border-radius: 60px;
+  padding: 60px 40px;
+  position: relative;
+  text-align: center;
+  z-index: 10;
+}
+
+@media (min-width: 992px) {
+  .quoteBox {
+    padding: 80px 100px;
+  }
+}
+
+.quoteMarksTop {
+  font-size: 80px;
+  color: #B1B1B1;
+  position: absolute;
+  top: 20px;
+  left: 40px;
+  line-height: 1;
+  opacity: 0.5;
+}
+
+.quoteMarksBottom {
+  font-size: 80px;
+  color: #B1B1B1;
+  position: absolute;
+  bottom: -20px;
+  right: 40px;
+  line-height: 1;
+  opacity: 0.5;
+}
+
+.quoteText {
+  font-size: 18px;
+  line-height: 1.8;
+  color: var(--color-text-dark);
+  text-align: center;
+}
+
+/* Avatars */
+.avatars {
+  position: absolute;
+  top: -100px;
+  left: -200px;
+  width: calc(100% + 400px);
+  height: calc(100% + 200px);
+  z-index: 5;
+  pointer-events: none;
+}
+
+.avatar {
+  position: absolute;
+  border-radius: 50%;
+  object-fit: cover;
+  z-index: 5;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+}
+
+/* Left side */
+.avatar1 { width: 90px; height: 90px; top: 0%; left: 10%; }
+.avatar2 { width: 50px; height: 50px; top: 40%; left: 2%; }
+.avatar3 { width: 160px; height: 160px; top: 50%; left: 8%; }
+.avatar4 { width: 100px; height: 100px; bottom: 5%; left: 0%; }
+
+/* Right side */
+.avatar5 { width: 110px; height: 110px; top: 5%; right: 5%; }
+.avatar6 { width: 60px; height: 60px; top: 25%; right: 18%; }
+.avatar7 { width: 80px; height: 80px; top: 50%; right: 15%; }
+.avatar8 { width: 220px; height: 220px; bottom: -5%; right: 2%; }
+
+@media (max-width: 991px) {
+  .avatars { display: none; }
+}
