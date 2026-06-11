@@ -15,15 +15,41 @@ const Footer = () => {
           transition={{ duration: 0.8 }}
         >
           <div className={styles.headingWrapper}>
-            <svg width="250" height="120" viewBox="0 0 250 120" fill="none" xmlns="http://www.w3.org/2000/svg" className={styles.squigglyLines}>
-              {/* Left Arrow (pointing to 'u') */}
-              <path d="M180,-20 C100,20 80,50 60,100" stroke="#FF7171" strokeWidth="2" fill="none" />
-              <path d="M45,90 L60,100 L75,85" stroke="#FF7171" strokeWidth="2" fill="none" strokeLinecap="round" strokeLinejoin="round" />
-              
-              {/* Right Arrow (pointing to 'b') */}
-              <path d="M240,-40 C160,0 140,40 110,100" stroke="#FF7171" strokeWidth="2" fill="none" />
-              <path d="M95,90 L110,100 L125,85" stroke="#FF7171" strokeWidth="2" fill="none" strokeLinecap="round" strokeLinejoin="round" />
-            </svg>
+            <div className={styles.arrowsWrapper}>
+              <svg viewBox="0 0 178 123" fill="none" xmlns="http://www.w3.org/2000/svg" className={styles.leftArrow1}>
+                <motion.path 
+                  d="M12.5435 122.809C13.2662 123.214 14.1804 122.956 14.5854 122.233L21.1855 110.457C21.5905 109.734 21.333 108.82 20.6103 108.415C19.8876 108.01 18.9735 108.267 18.5684 108.99L12.7017 119.458L2.23359 113.591C1.51092 113.186 0.596747 113.444 0.191733 114.167C-0.213281 114.889 0.0442324 115.803 0.766905 116.208L12.5435 122.809ZM13.2769 121.5L14.7207 121.093C13.2467 115.861 14.7418 106.161 25.4135 94.9465C36.0671 83.7509 55.7637 71.1882 90.2238 60.4319L89.7769 59L89.3299 57.5681C54.59 68.4118 34.37 81.1824 23.2402 92.8785C12.1286 104.555 9.97373 115.306 11.8331 121.907L13.2769 121.5ZM89.7769 59L90.2238 60.4319C124.946 49.5938 146.763 37.4335 159.932 26.5565C173.03 15.7387 177.777 6.00587 177.777 1.64509e-05L176.277 0L174.777 -1.64509e-05C174.777 4.6608 170.874 13.628 158.022 24.2435C145.241 34.7998 123.808 46.8062 89.3299 57.5681L89.7769 59Z" 
+                  fill="#FF6D6D"
+                  initial={{ opacity: 0, scale: 0.8 }}
+                  whileInView={{ opacity: 1, scale: 1 }}
+                  viewport={{ once: true }}
+                  animate={{ y: [0, -4, 0], x: [0, 3, 0] }}
+                  transition={{
+                    opacity: { duration: 0.6 },
+                    scale: { duration: 0.6 },
+                    y: { duration: 2.5, repeat: Infinity, ease: 'easeInOut' },
+                    x: { duration: 2.5, repeat: Infinity, ease: 'easeInOut' }
+                  }}
+                />
+              </svg>
+              <svg viewBox="0 0 178 123" fill="none" xmlns="http://www.w3.org/2000/svg" className={styles.leftArrow2}>
+                <motion.path 
+                  d="M12.5435 122.809C13.2662 123.214 14.1804 122.956 14.5854 122.233L21.1855 110.457C21.5905 109.734 21.333 108.82 20.6103 108.415C19.8876 108.01 18.9735 108.267 18.5684 108.99L12.7017 119.458L2.23359 113.591C1.51092 113.186 0.596747 113.444 0.191733 114.167C-0.213281 114.889 0.0442324 115.803 0.766905 116.208L12.5435 122.809ZM13.2769 121.5L14.7207 121.093C13.2467 115.861 14.7418 106.161 25.4135 94.9465C36.0671 83.7509 55.7637 71.1882 90.2238 60.4319L89.7769 59L89.3299 57.5681C54.59 68.4118 34.37 81.1824 23.2402 92.8785C12.1286 104.555 9.97373 115.306 11.8331 121.907L13.2769 121.5ZM89.7769 59L90.2238 60.4319C124.946 49.5938 146.763 37.4335 159.932 26.5565C173.03 15.7387 177.777 6.00587 177.777 1.64509e-05L176.277 0L174.777 -1.64509e-05C174.777 4.6608 170.874 13.628 158.022 24.2435C145.241 34.7998 123.808 46.8062 89.3299 57.5681L89.7769 59Z" 
+                  fill="#FF6D6D"
+                  initial={{ opacity: 0, scale: 0.8 }}
+                  whileInView={{ opacity: 1, scale: 1 }}
+                  viewport={{ once: true }}
+                  animate={{ y: [0, -4, 0], x: [0, 3, 0] }}
+                  transition={{
+                    opacity: { duration: 0.6 },
+                    scale: { duration: 0.6 },
+                    y: { duration: 2.5, repeat: Infinity, ease: 'easeInOut' },
+                    x: { duration: 2.5, repeat: Infinity, ease: 'easeInOut' },
+                    delay: 0.2
+                  }}
+                />
+              </svg>
+            </div>
             <h2 className={`${styles.heading} text-display`}>
               Subscribe to <br className="desktopBr"/>our newsletter
             </h2>
@@ -41,11 +67,7 @@ const Footer = () => {
             </motion.button>
           </div>
           {/* Decorative Purple Blob */}
-          <motion.div 
-            className={styles.blobPurple}
-            animate={{ y: [0, -15, 0] }}
-            transition={{ duration: 4, repeat: Infinity, ease: "easeInOut" }}
-          ></motion.div>
+          <div className={styles.blobPurple}></div>
         </motion.div>
 
         <hr className={styles.divider} />

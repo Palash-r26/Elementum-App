@@ -1,16 +1,18 @@
 .featuresWrapper {
   position: relative;
-  padding: 60px 0;
+  padding: 20px 0 60px 0;
 }
 
 @media (min-width: 992px) {
   .featuresWrapper {
-    padding: 100px 0;
+    padding: 40px 0 100px 0;
   }
 }
 
 .featureSection {
   padding: 40px 0;
+  position: relative;
+  z-index: 10;
 }
 
 @media (min-width: 992px) {
@@ -44,6 +46,8 @@
   display: flex;
   flex-direction: column;
   align-items: center;
+  position: relative;
+  z-index: 10;
 }
 
 @media (min-width: 992px) {
@@ -120,7 +124,7 @@
   transform: translateX(-50%);
   width: 500px;
   height: 500px;
-  background: radial-gradient(circle, rgba(255,194,234,0.4) 0%, rgba(255,194,234,0) 70%);
+  background: radial-gradient(circle, rgba(255, 32, 32, 0.3) 0%, rgba(255, 32, 32, 0) 70%);
   z-index: -2;
   pointer-events: none;
 }
@@ -205,12 +209,25 @@
 .bottomTriangle {
   position: absolute;
   bottom: 0;
-  left: 10%;
-  width: 80px;
-  height: 80px;
-  background-color: var(--color-primary-red);
+  left: 20%;
+  width: 40px;
+  height: 40px;
+  background: var(--color-purple);
   clip-path: polygon(50% 0%, 0% 100%, 100% 100%);
-  z-index: 3;
+  opacity: 0.8;
+  z-index: 5;
+}
+
+.connectingLine {
+  position: absolute;
+  top: 50%;
+  left: 55%;
+  transform: translate(-50%, -50%);
+  width: 100%;
+  max-width: 1400px;
+  height: 600px;
+  z-index: 0;
+  pointer-events: none;
 }
 
 @media (min-width: 992px) {
@@ -219,5 +236,46 @@
     height: 120px;
     left: 15%;
     bottom: -60px;
+  }
+}
+
+.topLeftTriangle {
+  position: absolute;
+  top: 10px;
+  left: -10px;
+  width: 150px;
+  height: 150px;
+  background-color: var(--color-primary-red);
+  clip-path: polygon(50% 0%, 0% 100%, 100% 100%);
+  z-index: 1;
+}
+
+.bottomRightTriangle {
+  position: absolute;
+  bottom: -20px;
+  right: 10px;
+  width: 180px;
+  height: 180px;
+  background-color: var(--color-primary-red);
+  clip-path: polygon(50% 0%, 0% 100%, 100% 100%);
+  z-index: 5;
+}
+
+@media (max-width: 991px) {
+  .leftCurve,
+  .rightCurve,
+  .pinkGlow,
+  .topLeftTriangle,
+  .bottomRightTriangle,
+  .redSquare {
+    display: none;
+  }
+  .featuresWrapper {
+    overflow: hidden;
+  }
+  .connectingLine {
+    height: 300px;
+    width: 250%; /* stretch it out so the curve looks less squished */
+    left: 50%;
   }
 }

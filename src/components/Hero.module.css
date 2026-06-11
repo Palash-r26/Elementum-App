@@ -5,14 +5,14 @@
   justify-content: center;
   position: relative;
   /* overflow: hidden removed to prevent sharp cutoffs of the glow */
-  padding: 60px 0;
+  padding: 60px 0 20px 0;
   background-color: var(--color-background);
 }
 
 @media (min-width: 992px) {
   .heroSection {
     min-height: 100vh;
-    padding-top: 100px;
+    padding: 100px 0 40px 0;
   }
 }
 
@@ -58,7 +58,7 @@
 /* Left Decorative Lines */
 .leftLines {
   position: absolute;
-  top: 50%;
+  top: 65%;
   left: 0;
   width: 80px;
   height: 250px;
@@ -74,26 +74,16 @@
   }
 }
 
-/* Full Red Gradient Circle */
-.bottomGlow {
+/* Full Red SVG Glow */
+.heroSvgGlow {
   position: absolute;
-  bottom: -150px;
+  bottom: -300px;
   left: 50%;
   transform: translateX(-50%);
-  width: 400px;
-  height: 400px;
-  background: radial-gradient(circle, rgba(255, 113, 113, 0.15) 0%, rgba(255, 255, 255, 0) 70%);
-  border-radius: 50%;
+  width: 766px;
+  height: 766px;
   z-index: 0;
   pointer-events: none;
-}
-
-@media (min-width: 992px) {
-  .bottomGlow {
-    width: 800px;
-    height: 800px;
-    bottom: -300px;
-  }
 }
 
 /* Avatars */
@@ -119,19 +109,41 @@
   z-index: 5;
 }
 
-/* Positioning 8 Avatars in a rough semi-circle arc */
-.avatar1 { width: 100px; height: 100px; top: 100px; left: 10%; }
-.avatar2 { width: 140px; height: 140px; top: 30px; left: 15%; }
-.avatar3 { width: 120px; height: 120px; top: -50px; left: 30%; }
-.avatar4 { width: 110px; height: 110px; top: 100px; left: 38%; }
-.avatar5 { width: 90px; height: 90px; top: 0px; left: 52%; }
-.avatar6 { width: 110px; height: 110px; top: 80px; left: 60%; }
-.avatar7 { width: 120px; height: 120px; top: -30px; left: 75%; }
-.avatar8 { width: 100px; height: 100px; top: 60px; left: 88%; }
+/* Positioning 8 Avatars to match the custom wavy layout - increased size */
+.avatar1 { width: 120px; height: 120px; top: 65px; left: 5%; }
+.avatar2 { width: 130px; height: 130px; top: 15px; left: 15%; }
+.avatar3 { width: 170px; height: 170px; top: -50px; left: 28%; }
+.avatar4 { width: 180px; height: 180px; top: 70px; left: 40%; }
+.avatar5 { width: 150px; height: 150px; top: -25px; left: 55%; }
+.avatar6 { width: 140px; height: 140px; top: 55px; left: 65%; }
+.avatar7 { width: 170px; height: 170px; top: -60px; left: 78%; }
+.avatar8 { width: 130px; height: 130px; top: 35px; left: 90%; }
 
 @media (max-width: 991px) {
+  .heroSection {
+    overflow: hidden;
+  }
+  .leftLines {
+    display: none;
+  }
   .avatar { display: none; } /* Hide some complexity on mobile for better UX */
-  .avatar1, .avatar4 { display: block; }
-  .avatar1 { width: 60px; height: 60px; top: 20px; left: 20%; }
-  .avatar4 { width: 70px; height: 70px; top: 20px; left: 60%; }
+  .avatar1, .avatar4, .avatar7 { display: block; }
+  .avatar1 { width: 85px; height: 85px; top: 40px; left: 10%; }
+  .avatar4 { width: 100px; height: 100px; top: 10px; left: 40%; }
+  .avatar7 { width: 85px; height: 85px; top: 50px; left: 70%; }
+}
+
+.heroImageContainer {
+  margin-top: 60px;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.heroMainImage {
+  max-width: 100%;
+  height: auto;
+  border-radius: 20px;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.1);
 }

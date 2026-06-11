@@ -35,25 +35,20 @@ const FeatureSection = ({ titleNode, subtext, imageSrc, reversed }) => {
           {/* Decorative shapes behind image */}
           {!reversed && <motion.div animate={{ rotate: [15, 375] }} transition={{ duration: 20, repeat: Infinity, ease: "linear" }} className={styles.redSquare}></motion.div>}
           
+          {reversed && (
+            <>
+              <div className={styles.topLeftTriangle}></div>
+              <div className={styles.bottomRightTriangle}></div>
+            </>
+          )}
+
           <div className={styles.imageMask}>
             <img src={imageSrc} alt="Feature visual" className={styles.image} />
           </div>
-          
-          {/* Decorative lines connected to image */}
-          {!reversed && (
-            <>
-              <svg className={styles.rightCurve} viewBox="0 0 200 300" fill="none">
-                <path d="M0,0 C100,50 200,150 150,300" stroke="#FF7171" strokeWidth="3" fill="none" />
-              </svg>
-              <svg className={styles.leftCurve} viewBox="0 0 300 300" fill="none">
-                <path d="M300,0 C200,100 100,200 0,300" stroke="#FF7171" strokeWidth="3" fill="none" />
-              </svg>
-            </>
-          )}
+
         </motion.div>
         
       </div>
-      {!reversed && <motion.div animate={{ rotate: 360 }} transition={{ duration: 20, repeat: Infinity, ease: "linear" }} className={styles.bottomTriangle}></motion.div>}
     </section>
   );
 };
@@ -68,16 +63,34 @@ const Features = () => {
       <FeatureSection 
         titleNode={<><span className="underlineYellow">Tomorrow</span> should <br className="desktopBr"/>be better than <span className="highlightGreen">today</span></>}
         subtext={<>We are a team of strategists, designers communicators, researchers. <br className="desktopBr"/>Togeather, we belive that progress only happens when you refuse <br className="desktopBr"/>to play things safe.</>}
-        imageSrc="/images/avatar_2.png" 
+        imageSrc="/images/feature2.png"
         reversed={false}
       />
       
-      {/* Removed the old generic connecting line */}
+      <svg className={styles.connectingLine} viewBox="0 0 1466.63 730.594" preserveAspectRatio="none" style={{ overflow: 'visible' }}>
+        <filter id="filter0_d_372_77" x="0" y="0" width="1466.63" height="730.594" filterUnits="userSpaceOnUse" colorInterpolationFilters="sRGB">
+          <feFlood floodOpacity="0" result="BackgroundImageFix"/>
+          <feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+          <feOffset dy="16"/>
+          <feGaussianBlur stdDeviation="6"/>
+          <feComposite in2="hardAlpha" operator="out"/>
+          <feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.25 0"/>
+          <feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_372_77"/>
+          <feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_372_77" result="shape"/>
+        </filter>
+        <path 
+          d="M1452.36 114.502C1402.86 5.50253 1005.49 -79.5229 926.989 136.477C819.565 432.062 760.489 426.477 676.989 430.477C593.489 434.477 279.364 285.069 161.615 405.964C30.6149 540.464 146.604 724.208 12.4887 697.477" 
+          stroke="#FF6D6D" 
+          strokeWidth="5" 
+          fill="none" 
+          filter="url(#filter0_d_372_77)"
+        />
+      </svg>
 
       <FeatureSection 
         titleNode={<><span className="highlightGreen">See</span> how we can <br className="desktopBr"/>help you <span className="underlineYellow">progress</span></>}
         subtext={<>We add a layer of fearless insights and action that allows change <br className="desktopBr"/>makers to accelerate their progress in areas such as brand, design <br className="desktopBr"/>digital, comms and social research.</>}
-        imageSrc="/images/avatar_3.png" 
+        imageSrc="/images/feature1.png" 
         reversed={true}
       />
     </div>

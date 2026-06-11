@@ -1,12 +1,12 @@
 .testimonialsSection {
-  padding: 60px 0;
+  padding: 60px 0 100px 0;
   position: relative;
   overflow: hidden;
 }
 
 @media (min-width: 992px) {
   .testimonialsSection {
-    padding: 120px 0;
+    padding: 120px 0 180px 0;
   }
 }
 
@@ -33,14 +33,14 @@
 .quoteWrapper {
   position: relative;
   width: 100%;
-  max-width: 900px;
+  max-width: 750px;
   margin: 0 auto;
 }
 
 .quoteBox {
   background-color: var(--color-green-light);
-  border-radius: 60px;
-  padding: 60px 40px;
+  border-radius: 40px;
+  padding: 50px 30px;
   position: relative;
   text-align: center;
   z-index: 10;
@@ -48,7 +48,7 @@
 
 @media (min-width: 992px) {
   .quoteBox {
-    padding: 80px 100px;
+    padding: 60px 80px;
   }
 }
 
@@ -73,8 +73,8 @@
 }
 
 .quoteText {
-  font-size: 18px;
-  line-height: 1.8;
+  font-size: 22px;
+  line-height: 1.6;
   color: var(--color-text-dark);
   text-align: center;
 }
@@ -82,9 +82,9 @@
 /* Avatars */
 .avatars {
   position: absolute;
-  top: -100px;
-  left: -200px;
-  width: calc(100% + 400px);
+  top: -180px;
+  left: -300px;
+  width: calc(100% + 600px);
   height: calc(100% + 200px);
   z-index: 5;
   pointer-events: none;
@@ -98,18 +98,35 @@
   box-shadow: 0 4px 20px rgba(0,0,0,0.1);
 }
 
-/* Left side */
-.avatar1 { width: 90px; height: 90px; top: 0%; left: 10%; }
-.avatar2 { width: 50px; height: 50px; top: 40%; left: 2%; }
-.avatar3 { width: 160px; height: 160px; top: 50%; left: 8%; }
-.avatar4 { width: 100px; height: 100px; bottom: 5%; left: 0%; }
+/* Left side cluster matching uploaded layout */
+.avatar1 { width: 85px; height: 85px; top: 20px; left: 160px; }
+.avatar2 { width: 45px; height: 45px; top: 200px; left: 20px; }
+.avatar3 { width: 155px; height: 155px; top: 280px; left: 80px; }
+.avatar4 { width: 100px; height: 100px; top: 520px; left: 40px; }
 
-/* Right side */
-.avatar5 { width: 110px; height: 110px; top: 5%; right: 5%; }
-.avatar6 { width: 60px; height: 60px; top: 25%; right: 18%; }
-.avatar7 { width: 80px; height: 80px; top: 50%; right: 15%; }
-.avatar8 { width: 220px; height: 220px; bottom: -5%; right: 2%; }
+/* Right side cluster matching uploaded layout */
+.avatar5 { width: 90px; height: 90px; top: 40px; right: 80px; }
+.avatar6 { width: 50px; height: 50px; top: 180px; right: 200px; }
+.avatar7 { width: 65px; height: 65px; top: 300px; right: 210px; }
+.avatar8 { width: 170px; height: 170px; top: 400px; right: 20px; }
 
 @media (max-width: 991px) {
   .avatars { display: none; }
+  .quoteBox {
+    padding: 30px 20px;
+    border-radius: 20px;
+  }
+  .quoteMarksTop {
+    font-size: 40px;
+    top: 10px;
+    left: 15px;
+  }
+  .quoteMarksBottom {
+    font-size: 40px;
+    bottom: -10px;
+    right: 15px;
+  }
+  .quoteText {
+    font-size: 18px;
+  }
 }

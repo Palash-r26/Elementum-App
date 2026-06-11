@@ -26,14 +26,22 @@ const Testimonials = () => {
             viewport={{ once: true }}
             transition={{ duration: 1, delay: 0.3 }}
           >
-            <motion.img animate={{ y: [0, -10, 0] }} transition={{ duration: 3, repeat: Infinity }} src="/images/avatar_1.png" alt="Customer" className={`${styles.avatar} ${styles.avatar1}`} />
-            <motion.img animate={{ y: [0, 10, 0] }} transition={{ duration: 4, repeat: Infinity }} src="/images/avatar_2.png" alt="Customer" className={`${styles.avatar} ${styles.avatar2}`} />
-            <motion.img animate={{ y: [0, -8, 0] }} transition={{ duration: 2.5, repeat: Infinity }} src="/images/avatar_3.png" alt="Customer" className={`${styles.avatar} ${styles.avatar3}`} />
-            <motion.img animate={{ y: [0, 12, 0] }} transition={{ duration: 5, repeat: Infinity }} src="/images/avatar_4.png" alt="Customer" className={`${styles.avatar} ${styles.avatar4}`} />
-            <motion.img animate={{ y: [0, -15, 0] }} transition={{ duration: 3.5, repeat: Infinity }} src="/images/avatar_1.png" alt="Customer" className={`${styles.avatar} ${styles.avatar5}`} />
-            <motion.img animate={{ y: [0, 8, 0] }} transition={{ duration: 4.5, repeat: Infinity }} src="/images/avatar_2.png" alt="Customer" className={`${styles.avatar} ${styles.avatar6}`} />
-            <motion.img animate={{ y: [0, -5, 0] }} transition={{ duration: 6, repeat: Infinity }} src="/images/avatar_3.png" alt="Customer" className={`${styles.avatar} ${styles.avatar7}`} />
-            <motion.img animate={{ y: [0, -12, 0] }} transition={{ duration: 5.5, repeat: Infinity }} src="/images/avatar_4.png" alt="Customer" className={`${styles.avatar} ${styles.avatar8}`} />
+            <motion.img src="/images/Ellipse 263.png" alt="Avatar 1" className={`${styles.avatar} ${styles.avatar1}`} 
+              animate={{ y: [0, 10, 0] }} transition={{ duration: 4, repeat: Infinity, ease: "easeInOut", delay: 0 }} />
+            <motion.img src="/images/Ellipse 264.png" alt="Avatar 2" className={`${styles.avatar} ${styles.avatar2}`} 
+              animate={{ y: [0, -15, 0] }} transition={{ duration: 5, repeat: Infinity, ease: "easeInOut", delay: 0.5 }} />
+            <motion.img src="/images/Ellipse 265.png" alt="Avatar 3" className={`${styles.avatar} ${styles.avatar3}`} 
+              animate={{ y: [0, 12, 0] }} transition={{ duration: 4.5, repeat: Infinity, ease: "easeInOut", delay: 1 }} />
+            <motion.img src="/images/Ellipse 266.png" alt="Avatar 4" className={`${styles.avatar} ${styles.avatar4}`} 
+              animate={{ y: [0, -10, 0] }} transition={{ duration: 3.5, repeat: Infinity, ease: "easeInOut", delay: 0.2 }} />
+            <motion.img src="/images/Ellipse 267.png" alt="Avatar 5" className={`${styles.avatar} ${styles.avatar5}`} 
+              animate={{ y: [0, 15, 0] }} transition={{ duration: 5.5, repeat: Infinity, ease: "easeInOut", delay: 0.8 }} />
+            <motion.img src="/images/Ellipse 268.png" alt="Avatar 6" className={`${styles.avatar} ${styles.avatar6}`} 
+              animate={{ y: [0, -12, 0] }} transition={{ duration: 4, repeat: Infinity, ease: "easeInOut", delay: 1.5 }} />
+            <motion.img src="/images/Ellipse 269.png" alt="Avatar 7" className={`${styles.avatar} ${styles.avatar7}`} 
+              animate={{ y: [0, 18, 0] }} transition={{ duration: 6, repeat: Infinity, ease: "easeInOut", delay: 0.4 }} />
+            <motion.img src="/images/Ellipse 270.png" alt="Avatar 8" className={`${styles.avatar} ${styles.avatar8}`} 
+              animate={{ y: [0, -20, 0] }} transition={{ duration: 5, repeat: Infinity, ease: "easeInOut", delay: 1.1 }} />
           </motion.div>
 
           <motion.div 

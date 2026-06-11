@@ -1,6 +1,7 @@
 import React from 'react';
 import { motion } from 'framer-motion';
 import styles from './Services.module.css';
+import rectangle661 from '../assets/Rectangle_661.png';
 
 const Services = () => {
   const servicesList = [
@@ -37,15 +38,17 @@ const Services = () => {
 
   return (
     <section id="services" className={styles.servicesSection}>
+      <svg className={styles.smallServicesLine} viewBox="0 0 1466.63 730.594" preserveAspectRatio="none" style={{ overflow: 'visible' }}>
+        <path 
+          d="M1452.36 114.502C1402.86 5.50253 1005.49 -79.5229 926.989 136.477C819.565 432.062 760.489 426.477 676.989 430.477C593.489 434.477 279.364 285.069 161.615 405.964C30.6149 540.464 146.604 724.208 12.4887 697.477" 
+          stroke="#FF6D6D" 
+          strokeWidth="10" 
+          fill="none" 
+        />
+      </svg>
       <div className={`container ${styles.servicesContainer}`}>
         
-        {/* Decorative connecting line from top */}
-        <svg className={styles.servicesLine} viewBox="0 0 400 300" preserveAspectRatio="none">
-          <filter id="shadowServices">
-            <feDropShadow dx="0" dy="10" stdDeviation="5" floodColor="#000" floodOpacity="0.1"/>
-          </filter>
-          <path d="M400,-100 C200,-50 150,150 100,200 C50,220 20,200 0,180" stroke="#FF7171" strokeWidth="3" fill="none" filter="url(#shadowServices)" />
-        </svg>
+
 
         <motion.h2 
           className={`${styles.heading} text-display`}
@@ -72,11 +75,13 @@ const Services = () => {
               <div className={`${styles.title} text-display`}>
                 {service.title}
                 {service.hasDecor && (
-                  <motion.div 
+                  <motion.img 
+                    src={rectangle661}
+                    alt="Decorative spinning rectangle"
                     className={styles.decorShape}
                     animate={{ rotate: 360 }}
-                    transition={{ duration: 10, repeat: Infinity, ease: "linear" }}
-                  ></motion.div>
+                    transition={{ duration: 8, repeat: Infinity, ease: "linear" }}
+                  />
                 )}
               </div>
               <div className={styles.arrow}><span className={styles.longArrow}></span></div>

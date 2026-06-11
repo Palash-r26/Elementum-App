@@ -21,6 +21,27 @@
   display: inline-block;
 }
 
+.arrowsWrapper {
+  position: absolute;
+  top: -80px;
+  left: 20px;
+  width: auto;
+  display: flex;
+  justify-content: flex-start;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.leftArrow1 {
+  width: 90px;
+  transform: translateX(40px);
+}
+
+.leftArrow2 {
+  width: 90px;
+  transform: translateX(-10px) translateY(10px);
+}
+
 .squigglyLines {
   position: absolute;
   top: -90px;
@@ -87,7 +108,7 @@
   background-color: var(--color-purple);
   border-radius: 50% 0 0 50%;
   z-index: 0;
-  transform: translateY(-50%);
+  transform: translateY(-50%) rotate(30deg);
 }
 
 @media (max-width: 991px) {
